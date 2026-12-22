@@ -3263,7 +3263,7 @@
                 <div>
                   ${renderSectionHeader(CONFIG.aboutHeadings.home.eyebrow, CONFIG.aboutHeadings.home.title, true)}
                   <p style="margin-bottom:1.75rem;">هو باحث في الفقه وأصوله بكلية الشريعة والقانون، وحاصل على الدكتوراه من الجامعة الإسلامية بمينيسوتا، ويسعى في رسالته إلى دمج الشريعة في حياة الناس اليومية.</p>
-                  <a href="#/about" class="btn btn-outline"><span class="btn__label">المزيد عن الدكتور</span></a>
+                  <a href="#/about" class="btn btn--primary"><span class="btn__label">المزيد عن الدكتور</span></a>
                 </div>
                 <div class="about-split-media">
                   <div class="leaf-frame-wrap">
